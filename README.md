@@ -57,7 +57,7 @@
 > **[Community Edition]**
 > This public repository contains the open-source community core of PromptVault.
 >
-> The live cloud platform ([promptvault.multihat.dev](https://promptvault.multihat.dev)), browser extension builds, and advanced Pro features (GitHub-style Version Control, Visual Diffs, and Multi-Tier Cloud Sync) are powered by the **PromptVault MAX Engine**.
+> The live cloud platform ([promptvault.multihat.dev](https://promptvault.multihat.dev)), bugs solved, ZERO tolerance on security, several updates on Architecture and Design Patterns, browser extension builds, and advanced Pro features (GitHub-style Version Control, Visual Diffs, Multi-Tier Cloud Sync and more) are powered by the **PromptVault MAX Engine**.
 
 ---
 
